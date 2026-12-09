@@ -104,3 +104,5 @@ Devices to add from the Discovery (once the Scan is run):
 - No creation, deletion, migration, snapshot nor restore; no command on hosts.
 - No real-time events (SSE): reads at the interval.
 - No user name nor password: a token only.
+
+Xen Orchestra and its logo are trademarks of Vates SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Vates SAS.

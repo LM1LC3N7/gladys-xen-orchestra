@@ -18,6 +18,7 @@ Handoff document: what is done, what was decided, what comes next.
 
 ## Decisions
 
+- **Logo (2026-12-09)**: official Xen Orchestra full logo (blue SVG) from the Vates press kit https://vates.tech/en/about-vates/marketing-assets-and-brand-guidelines/ (do not alter colors or proportions: respected; legal notice has only a general rights clause); holder Vates SAS read in https://vates.tech/en/legal/legal-notice/. XCP-ng is a Linux Foundation project, not named in the notice. Trademark notice added.
 - **Version 0.1.0** set by hand in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-xen-orchestra:0.1.0`);
   the first release (patch) gives 0.1.1.

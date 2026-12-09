@@ -111,3 +111,5 @@ Des appareils à ajouter depuis la Découverte (une fois le Scan lancé) :
 - Pas de création, suppression, migration, instantané ni restauration ; pas de commande sur les hôtes.
 - Pas d'événements en temps réel (SSE) : lecture à l'intervalle.
 - Pas de nom d'utilisateur ni de mot de passe : un jeton seulement.
+
+Xen Orchestra et son logo sont des marques de Vates SAS. Cette intégration est non officielle, sans lien avec Vates SAS ni approuvée par Vates SAS.

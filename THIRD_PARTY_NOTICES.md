@@ -20,3 +20,5 @@ This integration is distributed under the Apache License 2.0 (see `LICENSE`).
 ## Runtime dependency
 
 - `@gladysassistant/integration-sdk` (Apache-2.0), installed from npm.
+
+Xen Orchestra and its logo are trademarks of Vates SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Vates SAS.

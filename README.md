@@ -31,3 +31,5 @@ for the decisions and what comes next.
 Apache-2.0 (`LICENSE`). Written from the official documentation of the Xen Orchestra REST API; Xen
 Orchestra (AGPL-3.0) is only called over the network, none of its code is here. See
 `THIRD_PARTY_NOTICES.md`.
+
+Xen Orchestra and its logo are trademarks of Vates SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Vates SAS.
